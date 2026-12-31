@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 import '../features/hub_feature.dart';
+import '../edition/atlas_edition.dart';
 import '../navigation/hub_shell.dart';
 import '../navigation/hub_surface.dart';
 import '../onboarding/business_preset.dart';
@@ -20,7 +21,9 @@ import 'backup_restore_screen.dart';
 /// so the app is immediately usable. Shown by the boot gate when no Company
 /// exists; on success it invalidates [companyExistsProvider] and the shell loads.
 class OnboardingScreen extends ConsumerStatefulWidget {
-  const OnboardingScreen({super.key});
+  const OnboardingScreen({super.key, this.edition = AtlasEdition.solo});
+
+  final AtlasEdition edition;
 
   @override
   ConsumerState<OnboardingScreen> createState() => _OnboardingScreenState();
@@ -59,7 +62,12 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
       );
       // Make the chosen preset functional: persist it and set the module
       // toggles it implies (workspace visibility follows on this launch).
-      final settings = ref.read(hubSettingsProvider).applyingPreset(_preset);
+      final settings = ref
+          .read(hubSettingsProvider)
+          .applyingPreset(_preset)
+          .withUserMode(widget.edition == AtlasEdition.team
+              ? HubUserMode.accountant
+              : HubUserMode.owner);
       await ref.read(hubSettingsProvider.notifier).save(engine,
           settings.copyWith(features: {...settings.features, ..._extras}));
       ref.invalidate(companyExistsProvider);
@@ -78,8 +86,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
   /// instead of seeding a duplicate local company. On success the boot gate
   /// re-evaluates and finds the adopted Company.
   Future<void> _joinTeam() async {
-    final serverCtrl =
-        TextEditingController(text: 'https://team.neuradix.app');
+    final serverCtrl = TextEditingController(text: 'https://team.neuradix.app');
     final tokenCtrl = TextEditingController();
     final nameCtrl = TextEditingController();
     final deviceCtrl = TextEditingController(text: 'My device');
@@ -134,9 +141,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
       _error = null;
     });
     try {
-      final session =
-          await TeamAccountClient(baseUrl: serverCtrl.text.trim())
-              .joinAndConnect(
+      final session = await TeamAccountClient(baseUrl: serverCtrl.text.trim())
+          .joinAndConnect(
         invitationToken: tokenCtrl.text.trim(),
         displayName: nameCtrl.text.trim(),
         deviceName: deviceCtrl.text.trim(),
@@ -171,7 +177,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
   String _phoneSummary() {
     final settings = const HubSettings().applyingPreset(_preset);
     final s = HubSurface(
-        settings.copyWith(features: {...settings.features, ..._extras}));
+        settings.copyWith(features: {...settings.features, ..._extras}),
+        edition: widget.edition);
     return hubPhoneDestinations(s).map((d) => d.label).join(' · ');
   }
 
@@ -201,17 +208,22 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                   // Expanded so the title wraps on a small phone or at large
                   // text instead of overflowing.
                   Expanded(
-                    child: Text('Set up Neuradix Atlas',
+                    child: Text('Set up ${widget.edition.title}',
                         style: theme.textTheme.titleLarge),
                   ),
                 ],
               ),
               const SizedBox(height: 8),
               Text(
-                'We’ll create your chart of accounts, this year’s fiscal year, '
-                'VAT codes, and a company profile so you can start invoicing. '
-                'Everything is stored on this device; no account or internet '
-                'connection is needed.',
+                widget.edition == AtlasEdition.solo
+                    ? 'Tell us about your business so you can create invoices, '
+                        'record expenses and track payments. Atlas handles the '
+                        'accounting entries for you. Your records stay on this '
+                        'device and everyday work does not need the internet.'
+                    : 'Prepare your business profile, then connect it to your '
+                        'Atlas Team server. Your team will share documents, '
+                        'financial reports and server-confirmed transactions. '
+                        'If you already have an invitation, choose Join below.',
                 style: theme.textTheme.bodyMedium,
               ),
               const SizedBox(height: 24),
@@ -254,9 +266,13 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                 ),
                 items: [
                   for (final c in _currencies)
-                    DropdownMenuItem(value: c, child: Text('$c  ${HubSeeder.currencySymbol(c)}')),
+                    DropdownMenuItem(
+                        value: c,
+                        child: Text('$c  ${HubSeeder.currencySymbol(c)}')),
                 ],
-                onChanged: _seeding ? null : (v) => setState(() => _currency = v ?? 'EUR'),
+                onChanged: _seeding
+                    ? null
+                    : (v) => setState(() => _currency = v ?? 'EUR'),
               ),
               const SizedBox(height: 24),
               Text('Business type', style: theme.textTheme.titleSmall),
@@ -319,25 +335,32 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
               FilledButton.icon(
                 onPressed: _seeding ? null : _start,
                 icon: _seeding
-                    ? const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2))
+                    ? const SizedBox(
+                        width: 16,
+                        height: 16,
+                        child: CircularProgressIndicator(strokeWidth: 2))
                     : const Icon(Icons.rocket_launch_outlined),
-                label: const Text('Get started'),
+                label: Text(widget.edition == AtlasEdition.team
+                    ? 'Prepare my Team company'
+                    : 'Get started'),
               ),
               const SizedBox(height: 24),
               const Divider(),
               const SizedBox(height: 8),
-              Text(
-                'Joining an existing team? Skip the setup above — connect '
-                'with your invitation and this device adopts the team\'s '
-                'company, accounts and data.',
-                style: theme.textTheme.bodySmall,
-              ),
-              const SizedBox(height: 8),
-              OutlinedButton.icon(
-                onPressed: _seeding ? null : _joinTeam,
-                icon: const Icon(Icons.group_add_outlined),
-                label: const Text('Join an Atlas Team company instead'),
-              ),
+              if (widget.edition == AtlasEdition.team) ...[
+                Text(
+                  'Joining an existing team? Skip the setup above — connect '
+                  'with your invitation and this device adopts the team\'s '
+                  'company, accounts and data.',
+                  style: theme.textTheme.bodySmall,
+                ),
+                const SizedBox(height: 8),
+                OutlinedButton.icon(
+                  onPressed: _seeding ? null : _joinTeam,
+                  icon: const Icon(Icons.group_add_outlined),
+                  label: const Text('Join an Atlas Team company instead'),
+                ),
+              ],
               const SizedBox(height: 8),
               // A replacement device: bring the books back from a backup
               // instead of starting a new company.
@@ -352,7 +375,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
               if (_error != null)
                 Padding(
                   padding: const EdgeInsets.only(top: 16),
-                  child: Text(_error!, style: TextStyle(color: theme.colorScheme.error)),
+                  child: Text(_error!,
+                      style: TextStyle(color: theme.colorScheme.error)),
                 ),
             ],
           ),

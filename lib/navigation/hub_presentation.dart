@@ -1,4 +1,4 @@
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 /// Owner-view business language for the documents an owner touches daily
 /// (commercialisation plan §M1.2 "Business-language pass"). Engine terms stay

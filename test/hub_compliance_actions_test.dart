@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/modules/accounting/hub_compliance_actions.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/modules/accounting/hub_compliance_actions.dart';
 
 /// HU1 — the compliance command-bar action builder (pure).
 void main() {

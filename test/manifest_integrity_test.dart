@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
 
 /// Phase 2 guardrail: the Hub manifest must be internally consistent. Every
 /// child-table and link reference has to resolve to a registered DocType, and

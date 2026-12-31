@@ -4,14 +4,14 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/capture/capture_service.dart';
-import 'package:mercantis_hub_app/capture/llm_receipt_extractor.dart';
-import 'package:mercantis_hub_app/capture/receipt_parser.dart';
-import 'package:mercantis_hub_app/capture/receipt_text_recognizer.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/modules/capture/capture_module.dart';
-import 'package:mercantis_hub_app/onboarding/hub_seeder.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/capture/capture_service.dart';
+import 'package:neuradix_atlas_app/capture/llm_receipt_extractor.dart';
+import 'package:neuradix_atlas_app/capture/receipt_parser.dart';
+import 'package:neuradix_atlas_app/capture/receipt_text_recognizer.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/modules/capture/capture_module.dart';
+import 'package:neuradix_atlas_app/onboarding/hub_seeder.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// ADR-049: the capture orchestration. Drives intake → prefill → draft Purchase

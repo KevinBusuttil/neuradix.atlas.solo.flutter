@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Manufacturing module (ported from the Swift Hub `Manufacturing`). Stock-only
 /// (no GL): a Work Order, on completion, posts a Manufacturing Stock Entry that

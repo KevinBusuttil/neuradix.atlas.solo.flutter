@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 import 'package:sqflite_common/sqflite.dart';
 
 /// Business-facing numbering series: numbers a customer, supplier, tax

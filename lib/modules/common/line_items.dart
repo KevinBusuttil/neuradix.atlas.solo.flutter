@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Shared unit-of-measure options. UOM is modelled as a select (mirroring
 /// `Item.stock_uom`) rather than a link, because there is no `UOM` DocType in

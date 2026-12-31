@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/reports/report_builder.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/reports/report_builder.dart';
 
 /// HU3 — the visual report builder's definition-building (pure).
 void main() {

@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 /// The Hub's [SavedReportEngine] (HU3), reading the real document store and
 /// DocType metadata — so the visual report builder can execute grouped /

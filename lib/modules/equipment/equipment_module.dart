@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// S2 / V4 Repair & Garage (Phase 5): the register of the CUSTOMER's
 /// things we service — vehicles in a garage, boilers for a heating firm,

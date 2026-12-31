@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 /// Real-font loading for screenshot tests (the default test font renders
 /// glyphs as boxes). Same approach as the marketing golden: a system sans

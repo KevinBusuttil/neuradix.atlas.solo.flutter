@@ -1,12 +1,12 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/hub_interceptors.dart';
-import 'package:mercantis_hub_app/ledger/ledger_derivation_service.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart' hide isTrue;
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/modules/channels/channel_import_service.dart';
-import 'package:mercantis_hub_app/modules/channels/channel_order_csv_importer.dart';
-import 'package:mercantis_hub_app/onboarding/hub_seeder.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/hub_interceptors.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_derivation_service.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart' hide isTrue;
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/modules/channels/channel_import_service.dart';
+import 'package:neuradix_atlas_app/modules/channels/channel_order_csv_importer.dart';
+import 'package:neuradix_atlas_app/onboarding/hub_seeder.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// Sales channels (Phase 5, CSV first): a storefront's order-lines export is

@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/backup/hub_backup.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/backup/hub_backup.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Folder sync is turned off before a restore commits, so a crash after the

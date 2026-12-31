@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/capture/receipt_parser.dart';
+import 'package:neuradix_atlas_app/capture/receipt_parser.dart';
 
 /// ADR-049: the heuristic receipt parser. Covers the EU/US number groupings,
 /// labelled vs fallback totals, date formats, and the confidence signal.

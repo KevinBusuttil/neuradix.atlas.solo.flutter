@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/modules/selling/customer_statement.dart';
-import 'package:mercantis_hub_app/screens/bank_reconcile_screen.dart';
-import 'package:mercantis_hub_app/screens/customer_statement_screen.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/modules/selling/customer_statement.dart';
+import 'package:neuradix_atlas_app/screens/bank_reconcile_screen.dart';
+import 'package:neuradix_atlas_app/screens/customer_statement_screen.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// UX-BANKREC and phone statements (C2): bank reconciliation and the

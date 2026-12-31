@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// V3 Rental (Phase 5): hire out OUR units — tools, vans, rooms, kit.
 /// Pure composition:

@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart' show ReportResult;
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
-import 'package:mercantis_hub_app/onboarding/business_preset.dart';
-import 'package:mercantis_hub_app/reports/report_providers.dart';
-import 'package:mercantis_hub_app/screens/onboarding_screen.dart';
-import 'package:mercantis_hub_app/screens/reports_screen.dart';
-import 'package:mercantis_hub_app/screens/startup_error_screen.dart';
-import 'package:mercantis_hub_app/screens/support_screen.dart';
-import 'package:mercantis_hub_app/settings/hub_settings.dart';
-import 'package:mercantis_hub_app/support/support_diagnostics.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart' show ReportResult;
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/onboarding/business_preset.dart';
+import 'package:neuradix_atlas_app/reports/report_providers.dart';
+import 'package:neuradix_atlas_app/screens/onboarding_screen.dart';
+import 'package:neuradix_atlas_app/screens/reports_screen.dart';
+import 'package:neuradix_atlas_app/screens/startup_error_screen.dart';
+import 'package:neuradix_atlas_app/screens/support_screen.dart';
+import 'package:neuradix_atlas_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/support/support_diagnostics.dart';
 
 import '../support/hub_app_harness.dart';
 

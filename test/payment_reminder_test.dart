@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/modules/selling/hub_reminder_actions.dart';
-import 'package:mercantis_hub_app/modules/selling/payment_reminder.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/modules/selling/hub_reminder_actions.dart';
+import 'package:neuradix_atlas_app/modules/selling/payment_reminder.dart';
 
 /// The payment-reminder text and the action's overdue gating.
 void main() {

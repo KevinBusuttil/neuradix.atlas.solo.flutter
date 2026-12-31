@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/reports/aggregating_reports.dart';
-import 'package:mercantis_hub_app/reports/money_format.dart';
-import 'package:mercantis_hub_app/reports/report_summary.dart';
+import 'package:neuradix_atlas_app/reports/aggregating_reports.dart';
+import 'package:neuradix_atlas_app/reports/money_format.dart';
+import 'package:neuradix_atlas_app/reports/report_summary.dart';
 
 import '../support/synthetic_business.dart';
 

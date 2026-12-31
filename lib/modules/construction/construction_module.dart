@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// V6 Construction (Phase 5, final vertical). The one genuinely new
 /// mechanism the trade needs is PROGRESS BILLING WITH RETENTION: each

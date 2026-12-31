@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/reports/aggregating_reports.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/reports/aggregating_reports.dart';
 
 /// Pure tests for the app-side aggregating reports. A fake [DocumentListFn]
 /// returns canned rows by DocType, so the grouping / bucketing / balance math

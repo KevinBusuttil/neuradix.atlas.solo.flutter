@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 const _captureKey = Key('atlas-marketing-capture');
 const _marketingFontFamily = 'AtlasMarketing';

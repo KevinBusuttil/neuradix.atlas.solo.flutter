@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// The Hub's workflow state machines, ported field-for-field from the Swift
 /// `HubWorkflows`. Each submittable DocType binds to one of these via its

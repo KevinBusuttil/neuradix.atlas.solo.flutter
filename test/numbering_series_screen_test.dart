@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart' show NamingSeriesPolicy;
-import 'package:mercantis_hub_app/numbering/numbering_series.dart';
-import 'package:mercantis_hub_app/screens/numbering_series_screen.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart' show NamingSeriesPolicy;
+import 'package:neuradix_atlas_app/numbering/numbering_series.dart';
+import 'package:neuradix_atlas_app/screens/numbering_series_screen.dart';
 
 /// The Next # counter and the Next id sample were redundant (the sample embeds
 /// the number), which cramped the table on a phone and made "Set" wrap. The

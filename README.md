@@ -1,55 +1,79 @@
-# mercantis.hub.flutter
+# Neuradix Atlas Solo
 
-Full ERP application shell built on [mercantis.core.flutter](https://github.com/kevinbusuttil/mercantis.core.flutter).
+A complete Flutter ERP application for business owners without finance training.
+Solo brings everyday invoicing, expenses, payments and accountant reports into a
+plain-language interface. Local business operations work without a Team server.
 
-## Atlas architecture evolution
+This repository integrates the former `mercantis.core.flutter` runtime/UI and
+`mercantis.hub.flutter` application in one package. The companion
+[Atlas Team application](https://github.com/KevinBusuttil/neuradix.atlas.team.flutter)
+has its own repository and business/finance interface.
 
-The [evolution guide](docs/evolution/README.md) contains the canonical [architecture revision 0.6](docs/evolution/BTL_Rust_ERP_Architecture_v0_1.md), [P0–P7 implementation plan revision 1.4](docs/evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md) and [Claude Code Phase 0 prompt](docs/evolution/CLAUDE_CODE_PHASE_0.md).
+## Current implementation and plan
 
-For architecture-evolution work, start with **P0: preserve and establish the working baseline**. Preserve existing functionality, keep Flutter, and keep Solo simple, standalone and fully usable offline. Phase 0 does not implement the Rust migration. The commercial release gates below remain in force; evolution phases do not mark a release ready.
+Start with the [architecture and implementation guide](docs/evolution/README.md).
+The [architecture revision 0.8](docs/evolution/BTL_Rust_ERP_Architecture_v0_1.md)
+and [plan revision 1.6](docs/evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md)
+record the edition split and the continuing M0/P0–P7 programme.
+[Consolidation status](docs/evolution/CONSOLIDATION_STATUS.md) distinguishes actual
+merged code and validation from future work.
 
-## Commercialisation roadmap
+Solo's acceptance rule is firm: a non-finance owner must be able to set up and
+operate the business, correct mistakes and prepare the accountant's reports
+using the app's guidance without needing a finance person. The current owner
+interface is the starting implementation; representative-user acceptance and
+complete period-qualified accountant handover remain planned work.
 
-The canonical implementation sequence for taking Atlas to commercial readiness is:
+## Run and validate
 
-- [`docs/COMMERCIALISATION_IMPLEMENTATION_PLAN.md`](docs/COMMERCIALISATION_IMPLEMENTATION_PLAN.md) — current four-milestone execution plan: Atlas Solo RC → Atlas Solo 1.0 → Atlas Team RC → Atlas Team 1.0.
-- [`docs/ROADMAP_V2_SOLO_TEAM.md`](docs/ROADMAP_V2_SOLO_TEAM.md) — strategic Solo/Team architecture and edition boundaries. Its older implementation-phase ordering is superseded by the commercialisation plan above.
-
-For commercial-release work, implementation agents (Claude Code, ChatGPT/Codex, or maintainers) should read the commercialisation plan first, re-verify the stated gap against current `main`, and implement the earliest incomplete work package whose prerequisites are satisfied. For an explicitly requested architecture-evolution phase, follow the evolution plan and its phase boundary while retaining the applicable release gates.
-
-## Platforms
-
-Application id `com.neuradix.atlas` on every platform. Support levels are defined, with evidence, in [`docs/release/PLATFORM_MATRIX.md`](docs/release/PLATFORM_MATRIX.md). As of October 2026, **no platform is yet commercially supported**: each builds in CI, none has been tested on hardware.
-
-| Platform | Min version | Release build in CI | Commercially supported |
-|----------|-------------|---------------------|------------------------|
-| Android phone / tablet | 7.0 (API 24) | Yes (unsigned; signed job behind the `release` environment) | Not yet (pilot target) |
-| iOS / iPadOS | 17.0 | Yes (no codesign) | Not yet |
-| macOS | 14.0 | Yes (ad-hoc signed) | Not yet |
-| Windows | 11 (10 1809+ untested) | Yes (unsigned zip) | Not yet |
-
-Release, signing and readiness: [`docs/release/`](docs/release/) — start with [`SOLO_RELEASE_READINESS.md`](docs/release/SOLO_RELEASE_READINESS.md). User guides: [`docs/solo/`](docs/solo/README.md).
-
-## Modules
-
-| Module | DocTypes |
-|--------|----------|
-| CRM | Lead, Opportunity, Contact, Customer |
-| Selling | Quotation, Sales Order, Sales Invoice |
-| Buying | Supplier, Purchase Order, Purchase Invoice |
-| Stock | Item, Item Group, Warehouse, Stock Entry |
-| Accounting | Account, Journal Entry, Payment |
-| Setup | Company, Currency, Fiscal Year |
-
-## Getting started
+Use Flutter 3.44.0, matching CI:
 
 ```bash
 flutter pub get --enforce-lockfile
 flutter run
+flutter analyze
+flutter test --exclude-tags=team-e2e --concurrency=2 --timeout=2m
+python3 tool/check_shared_sources.py /path/to/neuradix.atlas.team.flutter
 ```
 
-## Architecture
+This repository defaults to Solo via `lib/edition/edition_defaults.dart`.
+Use the Team repository for Team builds. Both use the internal package name
+`neuradix_atlas_app` to keep common source compatible. There is no Core Git
+package dependency, local multi-repository workspace or framework build step.
 
-Hub registers its DocTypes and workflows by calling `AppInstaller.install(HubManifest.build())`
-during app boot. All document storage, sync, workflow, and expression evaluation is handled
-by the `mercantis_core` package.
+## Source layout
+
+| Path | Responsibility |
+| --- | --- |
+| `lib/main.dart`, `lib/atlas_app.dart` | Application startup and edition-aware routing |
+| `lib/edition` | Fixed build edition and posting-authority guard |
+| `lib/experience/solo`, `lib/experience/team` | Distinct home experiences |
+| `lib/platform/core` | Integrated metadata, document, storage and workflow engine |
+| `lib/platform/core_ui` | Integrated Flutter UI/runtime components |
+| `lib/modules`, `lib/ledger`, `lib/screens` | Preserved ERP features, calculations and workflows |
+| `test/platform`, `test/edition`, `test` | Imported Core tests, edition checks and existing ERP regression tests |
+
+New native identity: `com.neuradix.atlas.solo`; display name: Neuradix Atlas Solo.
+Android, iOS/iPadOS, macOS and Windows runners are retained. Historical build
+results do not prove these new identities on hardware. See the [transition and
+validation notes](docs/evolution/CONSOLIDATION_STATUS.md) before moving existing
+books, and the [release gates](docs/release/SOLO_RELEASE_READINESS.md).
+
+Preserved modules include selling, buying, stock, accounting, CRM, banking,
+reporting and the optional specialist workflows already in Hub. Their existing
+identifiers and financial behaviour remain stable. The Rust evolution and
+stock-closing enhancements are separate later work packages.
+
+## Maintenance
+
+Apply shared financial/runtime/protocol fixes to both edition repositories,
+link the companion commits and run the shared-source comparison. Separate
+repositories intentionally require paired maintenance; do not reintroduce a
+separate Flutter framework simply to avoid making the second change.
+
+Normal CI runs one Linux validation job. Native release builds, backend
+acceptance and marketing renders are explicit workflows; use them when their
+scope requires it. See [CI policy](docs/CI_POLICY.md). The existing
+[commercialisation plan](docs/COMMERCIALISATION_IMPLEMENTATION_PLAN.md) and
+[user guides](docs/solo/README.md) remain reference material; refresh legacy
+branding, screenshots and acceptance evidence as each new edition is qualified.

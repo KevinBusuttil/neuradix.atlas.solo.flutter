@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/screens/tables_screen.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/screens/tables_screen.dart';
 
 /// V2-2: the floor map renders free/occupied tables with running totals,
 /// bar tabs as chips, and an occupied table opens its tab sheet.

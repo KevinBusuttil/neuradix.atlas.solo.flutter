@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// V7 Memberships (Phase 5): gyms, clubs, associations, co-workings.
 /// The same composition as V5 property: the MEMBERSHIP FEE IS A

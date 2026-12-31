@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// VAT / Tax foundation master data (ported from the Swift Hub `Tax` module).
 ///

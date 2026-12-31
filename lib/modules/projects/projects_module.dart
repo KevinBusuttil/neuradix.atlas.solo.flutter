@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Projects / jobs for service businesses (Phase 6): a Project groups the
 /// work, Tasks track what needs doing, Timesheets capture billable (and

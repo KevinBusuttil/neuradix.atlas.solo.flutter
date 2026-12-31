@@ -1,16 +1,16 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/hub_interceptors.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart' hide isTrue;
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/modules/projects/project_billing.dart';
-import 'package:mercantis_hub_app/onboarding/business_preset.dart';
-import 'package:mercantis_hub_app/onboarding/hub_seeder.dart';
-import 'package:mercantis_hub_app/reports/aggregating_reports.dart';
-import 'package:mercantis_hub_app/features/hub_feature.dart';
-import 'package:mercantis_hub_app/navigation/hub_surface.dart';
-import 'package:mercantis_hub_app/settings/hub_settings.dart';
-import 'package:mercantis_hub_app/workspaces/hub_workspaces.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/hub_interceptors.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart' hide isTrue;
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/modules/projects/project_billing.dart';
+import 'package:neuradix_atlas_app/onboarding/business_preset.dart';
+import 'package:neuradix_atlas_app/onboarding/hub_seeder.dart';
+import 'package:neuradix_atlas_app/reports/aggregating_reports.dart';
+import 'package:neuradix_atlas_app/features/hub_feature.dart';
+import 'package:neuradix_atlas_app/navigation/hub_surface.dart';
+import 'package:neuradix_atlas_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/workspaces/hub_workspaces.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// Projects (Phase 6): billing turns unbilled billable time + expenses into

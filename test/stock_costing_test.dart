@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/ledger/stock_costing.dart';
+import 'package:neuradix_atlas_app/ledger/stock_costing.dart';
 
 /// H5 valuation: pure cost-of-issue calculation for both valuation methods.
 void main() {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 /// Phase 4 Appointments workspace: the front desk. Book (slot + deposit
 /// in one move), run the day, complete to invoice, count commissions.

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/screens/onboarding_screen.dart';
-import 'package:mercantis_hub_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/screens/onboarding_screen.dart';
+import 'package:neuradix_atlas_app/settings/hub_settings.dart';
 
 import '../support/hub_app_harness.dart';
 

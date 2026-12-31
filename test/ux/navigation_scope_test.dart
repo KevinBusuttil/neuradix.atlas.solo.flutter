@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
-import 'package:mercantis_hub_app/features/hub_feature.dart';
-import 'package:mercantis_hub_app/navigation/hub_shell.dart';
-import 'package:mercantis_hub_app/navigation/hub_surface.dart';
-import 'package:mercantis_hub_app/onboarding/business_preset.dart';
-import 'package:mercantis_hub_app/settings/hub_settings.dart';
-import 'package:mercantis_hub_app/workspaces/hub_workspaces.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/features/hub_feature.dart';
+import 'package:neuradix_atlas_app/navigation/hub_shell.dart';
+import 'package:neuradix_atlas_app/navigation/hub_surface.dart';
+import 'package:neuradix_atlas_app/onboarding/business_preset.dart';
+import 'package:neuradix_atlas_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/workspaces/hub_workspaces.dart';
 
 import '../support/hub_app_harness.dart';
 

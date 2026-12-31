@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/booking/booking_service.dart';
-import 'package:mercantis_hub_app/screens/commissions_screen.dart';
+import 'package:neuradix_atlas_app/booking/booking_service.dart';
+import 'package:neuradix_atlas_app/screens/commissions_screen.dart';
 
 /// P4-2: the commission report renders one row per staff member with
 /// the invoiced base and the earned commission.

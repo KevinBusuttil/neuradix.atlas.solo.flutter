@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/field_service/field_service_kpis.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/field_service/field_service_kpis.dart';
 
 /// V1-6: the KPI aggregation is pure — feed it documents, get the numbers
 /// an owner asks for: work done, revenue by technician, unbilled leakage,

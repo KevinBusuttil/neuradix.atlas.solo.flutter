@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/modules/accounting/year_end_close_service.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/modules/accounting/year_end_close_service.dart';
 
 /// HU1 — year-end close: the pure P&L balance-gathering.
 void main() {

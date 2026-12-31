@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/ledger_derivation.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart';
-import 'package:mercantis_hub_app/ledger/stock_balance.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_derivation.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart';
+import 'package:neuradix_atlas_app/ledger/stock_balance.dart';
 
 /// Phase 3 correctness suite for the ledger spine. All pure — no database —
 /// so it directly exercises the accounting/stock logic that must be exact.

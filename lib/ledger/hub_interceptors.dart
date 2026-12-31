@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 import '../pricing/price_resolver.dart';
 import '../scheduling/scheduling_service.dart';

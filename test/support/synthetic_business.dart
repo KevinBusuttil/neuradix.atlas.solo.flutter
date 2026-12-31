@@ -1,10 +1,10 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/dashboards/owner_kpis.dart';
-import 'package:mercantis_hub_app/manifest/hub_dashboards.dart';
-import 'package:mercantis_hub_app/manifest/hub_reports.dart';
-import 'package:mercantis_hub_app/reports/aggregating_reports.dart';
-import 'package:mercantis_hub_app/reports/report_providers.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/dashboards/owner_kpis.dart';
+import 'package:neuradix_atlas_app/manifest/hub_dashboards.dart';
+import 'package:neuradix_atlas_app/manifest/hub_reports.dart';
+import 'package:neuradix_atlas_app/reports/aggregating_reports.dart';
+import 'package:neuradix_atlas_app/reports/report_providers.dart';
 
 /// A small, fictional service business ("Harbour Lane Design") as an
 /// in-memory document set. Production KPI, dashboard and report code runs

@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/modules/selling/hub_document_lineage.dart';
-import 'package:mercantis_hub_app/modules/selling/hub_lineage_actions.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/modules/selling/hub_document_lineage.dart';
+import 'package:neuradix_atlas_app/modules/selling/hub_lineage_actions.dart';
 
 /// HU4 — conversion-lineage inspector (pure logic).
 void main() {

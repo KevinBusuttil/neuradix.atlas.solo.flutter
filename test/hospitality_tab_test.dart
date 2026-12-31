@@ -1,13 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/hospitality/hospitality_audit.dart';
-import 'package:mercantis_hub_app/hospitality/tab_service.dart';
-import 'package:mercantis_hub_app/ledger/hub_interceptors.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart' hide isTrue;
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/modules/pos/pos_receipt.dart';
-import 'package:mercantis_hub_app/payments/pos_checkout.dart';
-import 'package:mercantis_hub_app/pricing/price_resolver.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/hospitality/hospitality_audit.dart';
+import 'package:neuradix_atlas_app/hospitality/tab_service.dart';
+import 'package:neuradix_atlas_app/ledger/hub_interceptors.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart' hide isTrue;
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/modules/pos/pos_receipt.dart';
+import 'package:neuradix_atlas_app/payments/pos_checkout.dart';
+import 'package:neuradix_atlas_app/pricing/price_resolver.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// V2-1 hospitality: a tab is pre-fiscal working state on a table; the

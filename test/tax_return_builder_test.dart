@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/modules/accounting/tax_return_builder.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/modules/accounting/tax_return_builder.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// H2 — the VAT/tax return builder: pure aggregation + the engine-wired fill.

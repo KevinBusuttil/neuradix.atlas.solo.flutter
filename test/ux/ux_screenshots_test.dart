@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/reports/report_providers.dart';
-import 'package:mercantis_hub_app/screens/onboarding_screen.dart';
-import 'package:mercantis_hub_app/screens/reports_screen.dart';
-import 'package:mercantis_hub_app/onboarding/business_preset.dart';
-import 'package:mercantis_hub_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/reports/report_providers.dart';
+import 'package:neuradix_atlas_app/screens/onboarding_screen.dart';
+import 'package:neuradix_atlas_app/screens/reports_screen.dart';
+import 'package:neuradix_atlas_app/onboarding/business_preset.dart';
+import 'package:neuradix_atlas_app/settings/hub_settings.dart';
 
 import '../support/hub_app_harness.dart';
 import '../support/screenshot_fonts.dart';

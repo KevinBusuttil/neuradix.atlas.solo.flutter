@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/hospitality/hospitality_audit.dart';
-import 'package:mercantis_hub_app/screens/hospitality_audit_screen.dart';
+import 'package:neuradix_atlas_app/hospitality/hospitality_audit.dart';
+import 'package:neuradix_atlas_app/screens/hospitality_audit_screen.dart';
 
 /// V2-5: the void/comp audit screen renders each giveaway with its
 /// reason and value, sectioned with totals.

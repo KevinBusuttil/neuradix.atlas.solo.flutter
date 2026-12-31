@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Builds a draft of a downstream document from an upstream one, so an operator
 /// can convert a Quotation → Sales Order, an order into a Delivery or Invoice,

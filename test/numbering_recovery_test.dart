@@ -2,12 +2,12 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/backup/hub_backup.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/numbering/numbering_recovery.dart';
-import 'package:mercantis_hub_app/onboarding/hub_seeder.dart';
-import 'package:mercantis_hub_app/payments/guided_payment.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/backup/hub_backup.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/numbering/numbering_recovery.dart';
+import 'package:neuradix_atlas_app/onboarding/hub_seeder.dart';
+import 'package:neuradix_atlas_app/payments/guided_payment.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 

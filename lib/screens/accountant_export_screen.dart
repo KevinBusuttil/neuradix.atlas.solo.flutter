@@ -5,8 +5,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '../reports/accountant_export.dart';
@@ -50,7 +50,9 @@ Future<ReportResult> _statement(HubAggregatingReports reports, int index,
 /// asked for, window the GL journal to the period, and hand the pack over as
 /// a real CSV file (with clipboard as the quick fallback).
 class AccountantExportScreen extends ConsumerStatefulWidget {
-  const AccountantExportScreen({super.key});
+  const AccountantExportScreen({super.key, this.simple = false});
+
+  final bool simple;
 
   @override
   ConsumerState<AccountantExportScreen> createState() =>
@@ -154,7 +156,7 @@ class _AccountantExportScreenState
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return ResponsiveScaffold(
-      title: 'Accountant export',
+      title: widget.simple ? 'Reports for my accountant' : 'Accountant export',
       // Surface a back affordance when reached via a push (no AppBar here).
       leading: Navigator.of(context).canPop() ? const BackButton() : null,
       padBody: false,
@@ -175,13 +177,23 @@ class _AccountantExportScreenState
       body: ListView(
         padding: const EdgeInsets.all(MercantisSpacing.lg),
         children: [
-          Text('Tick what your accountant asked for, then build the pack and '
-              'save it as a CSV file.',
+          Text(
+              widget.simple
+                  ? 'Atlas has selected the reports for you. Prepare the file, '
+                      'save it, then give it to your accountant. You can do this offline.'
+                  : 'Tick what your accountant asked for, then build the pack and '
+                      'save it as a CSV file.',
               style: theme.textTheme.bodySmall),
           const SizedBox(height: MercantisSpacing.sm),
           AtlasSectionCard(
-            name: 'Statements',
-            child: Column(
+            name: widget.simple ? 'What to include' : 'Statements',
+            child: ExpansionTile(
+              initiallyExpanded: !widget.simple,
+              title: Text(widget.simple
+                  ? (_selected.length == _statementTitles.length
+                      ? 'All standard reports selected'
+                      : '${_selected.length} reports selected')
+                  : 'Choose statements'),
               children: [
                 for (var i = 0; i < _statementTitles.length; i++)
                   CheckboxListTile(
@@ -203,7 +215,9 @@ class _AccountantExportScreenState
           ),
           const SizedBox(height: MercantisSpacing.md),
           AtlasSectionCard(
-            name: 'Journal period (optional)',
+            name: widget.simple
+                ? 'Transaction dates (optional)'
+                : 'Journal period (optional)',
             child: Padding(
               padding: const EdgeInsets.all(MercantisSpacing.md),
               child: Row(
@@ -234,6 +248,9 @@ class _AccountantExportScreenState
             ),
           ),
           const SizedBox(height: MercantisSpacing.lg),
+          const Text('The dates limit the transaction list. Balance and profit '
+              'summaries use the current records, not this date range.'),
+          const SizedBox(height: MercantisSpacing.sm),
           FilledButton.icon(
             onPressed: (_building || _selected.isEmpty) ? null : _build,
             icon: _building
@@ -242,7 +259,8 @@ class _AccountantExportScreenState
                     height: 16,
                     child: CircularProgressIndicator(strokeWidth: 2))
                 : const Icon(Icons.description_outlined),
-            label: const Text('Build export pack'),
+            label: Text(
+                widget.simple ? 'Prepare my reports' : 'Build export pack'),
           ),
           if (_error != null)
             Padding(
@@ -282,8 +300,8 @@ class _AccountantExportScreenState
                     ),
                     child: SelectableText(
                       _csv!,
-                      style:
-                          const TextStyle(fontFamily: 'monospace', fontSize: 12),
+                      style: const TextStyle(
+                          fontFamily: 'monospace', fontSize: 12),
                     ),
                   ),
                 ],

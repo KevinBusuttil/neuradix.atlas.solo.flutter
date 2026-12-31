@@ -1,8 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/backup/hub_backup.dart';
-import 'package:mercantis_hub_app/capture/capture_secret_store.dart';
-import 'package:mercantis_hub_app/capture/capture_settings_providers.dart';
+import 'package:neuradix_atlas_app/backup/hub_backup.dart';
+import 'package:neuradix_atlas_app/capture/capture_secret_store.dart';
+import 'package:neuradix_atlas_app/capture/capture_settings_providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// R4: the AI capture API key lives in secure storage only. Older versions

@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// One item's count-sheet row: what the system says vs what the shelf says.
 class StockCountLine {

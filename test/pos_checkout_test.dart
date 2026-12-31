@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/payments/pos_checkout.dart';
+import 'package:neuradix_atlas_app/payments/pos_checkout.dart';
 
 /// Pure tests for the POS checkout builder: tender/change math and POS Invoice
 /// construction.

@@ -4,11 +4,11 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/team/team_account_client.dart';
-import 'package:mercantis_hub_app/team/team_posting_service.dart';
-import 'package:mercantis_hub_app/team/team_protocol.dart';
-import 'package:mercantis_hub_app/team/team_session.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/team/team_account_client.dart';
+import 'package:neuradix_atlas_app/team/team_posting_service.dart';
+import 'package:neuradix_atlas_app/team/team_protocol.dart';
+import 'package:neuradix_atlas_app/team/team_session.dart';
 
 /// C6: the app's half of the Team protocol contract.
 void main() {

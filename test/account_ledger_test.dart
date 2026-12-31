@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/modules/accounting/hub_account_actions.dart';
-import 'package:mercantis_hub_app/screens/account_ledger_screen.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/modules/accounting/hub_account_actions.dart';
+import 'package:neuradix_atlas_app/screens/account_ledger_screen.dart';
 
 /// The per-account ledger: the balance maths ([buildAccountLedger]) and the
 /// "Ledger" command-bar action gating ([hubAccountActionsFor]).

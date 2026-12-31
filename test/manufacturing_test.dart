@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/ledger_derivation.dart';
-import 'package:mercantis_hub_app/manufacturing/manufacturing.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_derivation.dart';
+import 'package:neuradix_atlas_app/manufacturing/manufacturing.dart';
 
 /// Pure tests for the manufacturing helpers: BOM explosion + rollup, and the
 /// completion Stock Entry (which posts via the existing Stock Entry derivation).

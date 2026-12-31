@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/navigation/hub_surface.dart';
-import 'package:mercantis_hub_app/settings/hub_settings.dart';
-import 'package:mercantis_hub_app/workspaces/home_workspace.dart';
+import 'package:neuradix_atlas_app/navigation/hub_surface.dart';
+import 'package:neuradix_atlas_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/workspaces/home_workspace.dart';
 
 /// The Notification inbox (ADR-048) and Recents views are surfaced from the Home
 /// workspace's quick actions, routing to the routes wired in hub_navigation.

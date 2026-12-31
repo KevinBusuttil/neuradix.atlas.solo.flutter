@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/capture/receipt_text_recognizer.dart';
+import 'package:neuradix_atlas_app/capture/receipt_text_recognizer.dart';
 
 /// ADR-049: the OCR abstraction. On the Linux test host there's no on-device
 /// recogniser, so the provider must hand back the graceful fallback rather than

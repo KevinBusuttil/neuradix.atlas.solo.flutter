@@ -1,5 +1,7 @@
 # Neuradix Atlas Roadmap V2 — Solo / Team, Rust Backend, Setup Library, Rule-First AI
 
+> **31 December 2026 consolidation:** the [current architecture](evolution/BTL_Rust_ERP_Architecture_v0_1.md) and [implementation plan](evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md) govern the two complete Solo/Team Flutter repositories and supersede the former separate Core/Hub ownership. Solo targets owners without finance knowledge; independent use is an acceptance requirement. Existing commercial release gates below remain in force. See [implemented scope and validation](evolution/CONSOLIDATION_STATUS.md).
+
 **Status:** Accepted strategic direction; implementation sequencing superseded on 2026-09-13  
 **Date:** 2026-07-06  
 **Supersedes:** Sections 9 (MVP scope) and 12 (roadmap) of `docs/FUNCTIONAL_GAP_ROADMAP.md`. The audit's findings (§1–8), requirements (§10–11), risks (§13) and technical appendix (§15) remain the factual baseline and are unchanged except for the POS correction below.  

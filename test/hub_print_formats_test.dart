@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/modules/selling/selling_module.dart';
-import 'package:mercantis_hub_app/printing/hub_print_formats.dart';
-import 'package:mercantis_hub_app/printing/hub_print_actions.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/modules/selling/selling_module.dart';
+import 'package:neuradix_atlas_app/printing/hub_print_formats.dart';
+import 'package:neuradix_atlas_app/printing/hub_print_actions.dart';
 
 /// HU2 — default print format + the print-preview action gating (pure).
 void main() {

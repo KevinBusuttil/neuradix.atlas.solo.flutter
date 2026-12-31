@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Online sales channels (Phase 5): generic channel entities that any
 /// storefront (CSV export today, WooCommerce/Shopify polling later) feeds.

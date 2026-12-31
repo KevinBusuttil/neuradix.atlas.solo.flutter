@@ -1,5 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 import '../dashboards/hub_dashboard_cards.dart';
 import '../modules/accounting/hub_account_actions.dart';
 import '../modules/accounting/hub_history_actions.dart';
@@ -149,7 +149,8 @@ void wireHubNavigation(WidgetRef ref) {
     registry.registerRoute(
         'field-service-kpis', (c, s) => const FieldServiceKpisScreen());
     registry.registerRoute(
-        'accountant-export', (c, s) => const AccountantExportScreen());
+        'accountant-export', (c, s) => Consumer(builder: (context, ref, _) =>
+            AccountantExportScreen(simple: ref.watch(hubSurfaceProvider).plainLanguage)));
     registry.registerRoute(
         'report-builder', (c, s) => const ReportBuilderScreen());
     registry.registerRoute('dashboards', (c, s) => const DashboardsScreen());

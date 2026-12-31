@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 import '../features/hub_feature.dart';
+import '../edition/atlas_edition.dart';
 import '../settings/hub_settings.dart';
 import '../workspaces/hub_workspaces.dart';
 import 'hub_presentation.dart';
@@ -58,44 +59,109 @@ Requirement? hubRequirementFor(String workspaceId, String? routeName) =>
 /// A destination whose feature is switched off falls back to an essential one
 /// so the bar never points at a hidden area.
 List<ShellDestination> hubPhoneDestinations(HubSurface s) {
+  if (s.edition == AtlasEdition.team) {
+    return const [
+      ShellDestination(
+          id: 'overview',
+          label: 'Overview',
+          location: '/w/home',
+          icon: Icons.business_outlined,
+          selectedIcon: Icons.business),
+      ShellDestination(
+          id: 'sales',
+          label: 'Sales',
+          location: '/w/sales_fulfilment',
+          icon: Icons.sell_outlined,
+          selectedIcon: Icons.sell),
+      ShellDestination(
+          id: 'finance',
+          label: 'Finance',
+          location: '/w/finance',
+          icon: Icons.account_balance_outlined,
+          selectedIcon: Icons.account_balance),
+      ShellDestination(
+          id: 'reports',
+          label: 'Reports',
+          location: '/w/reports',
+          icon: Icons.assessment_outlined,
+          selectedIcon: Icons.assessment),
+    ];
+  }
   const today = ShellDestination(
-    id: 'today', label: 'Today', location: '/w/home',
-    icon: Icons.today_outlined, selectedIcon: Icons.today,
+    id: 'today',
+    label: 'Today',
+    location: '/w/home',
+    icon: Icons.today_outlined,
+    selectedIcon: Icons.today,
   );
   const money = ShellDestination(
-    id: 'money', label: 'Money', location: '/w/finance',
+    id: 'money',
+    label: 'Money',
+    location: '/w/finance',
     icon: Icons.account_balance_wallet_outlined,
     selectedIcon: Icons.account_balance_wallet,
     semanticsHint: 'Get paid, pay suppliers, bank and VAT',
   );
   const customers = ShellDestination(
-    id: 'customers', label: 'Customers', location: '/list/Customer',
-    matchPrefixes: ['/form/Customer/', '/w/sales_fulfilment/customer-account',
-        '/w/sales_fulfilment/customer-statement'],
-    icon: Icons.people_outline, selectedIcon: Icons.people,
+    id: 'customers',
+    label: 'Customers',
+    location: '/list/Customer',
+    matchPrefixes: [
+      '/form/Customer/',
+      '/w/sales_fulfilment/customer-account',
+      '/w/sales_fulfilment/customer-statement'
+    ],
+    icon: Icons.people_outline,
+    selectedIcon: Icons.people,
   );
   const invoices = ShellDestination(
-    id: 'invoices', label: 'Invoices', location: '/list/Sales Invoice',
-    matchPrefixes: ['/form/Sales Invoice/', '/list/Quotation',
-        '/form/Quotation/'],
-    icon: Icons.receipt_long_outlined, selectedIcon: Icons.receipt_long,
+    id: 'invoices',
+    label: 'Invoices',
+    location: '/list/Sales Invoice',
+    matchPrefixes: [
+      '/form/Sales Invoice/',
+      '/list/Quotation',
+      '/form/Quotation/'
+    ],
+    icon: Icons.receipt_long_outlined,
+    selectedIcon: Icons.receipt_long,
   );
   const sales = ShellDestination(
-    id: 'sales', label: 'Sales', location: '/w/sales_fulfilment',
-    matchPrefixes: ['/list/Sales Invoice', '/form/Sales Invoice/',
-        '/list/Quotation', '/form/Quotation/', '/list/Sales Order',
-        '/form/Sales Order/', '/list/Customer', '/form/Customer/'],
-    icon: Icons.sell_outlined, selectedIcon: Icons.sell,
+    id: 'sales',
+    label: 'Sales',
+    location: '/w/sales_fulfilment',
+    matchPrefixes: [
+      '/list/Sales Invoice',
+      '/form/Sales Invoice/',
+      '/list/Quotation',
+      '/form/Quotation/',
+      '/list/Sales Order',
+      '/form/Sales Order/',
+      '/list/Customer',
+      '/form/Customer/'
+    ],
+    icon: Icons.sell_outlined,
+    selectedIcon: Icons.sell,
   );
   const stock = ShellDestination(
-    id: 'stock', label: 'Stock', location: '/w/inventory',
-    matchPrefixes: ['/list/Item', '/form/Item/', '/list/Stock Entry',
-        '/form/Stock Entry/'],
-    icon: Icons.inventory_2_outlined, selectedIcon: Icons.inventory_2,
+    id: 'stock',
+    label: 'Stock',
+    location: '/w/inventory',
+    matchPrefixes: [
+      '/list/Item',
+      '/form/Item/',
+      '/list/Stock Entry',
+      '/form/Stock Entry/'
+    ],
+    icon: Icons.inventory_2_outlined,
+    selectedIcon: Icons.inventory_2,
   );
   const till = ShellDestination(
-    id: 'till', label: 'Till', location: '/w/sales_fulfilment/pos-till',
-    icon: Icons.point_of_sale_outlined, selectedIcon: Icons.point_of_sale,
+    id: 'till',
+    label: 'Till',
+    location: '/w/sales_fulfilment/pos-till',
+    icon: Icons.point_of_sale_outlined,
+    selectedIcon: Icons.point_of_sale,
   );
 
   final hasStock = s.has(HubFeature.stock);
@@ -160,8 +226,13 @@ class _HiddenFeatureViewState extends ConsumerState<HiddenFeatureView> {
   @override
   Widget build(BuildContext context) {
     final settings = ref.watch(hubSettingsProvider);
-    final (String title, String message, String action, VoidCallback onTap,
-        IconData icon) = switch (widget.requirement) {
+    final (
+      String title,
+      String message,
+      String action,
+      VoidCallback onTap,
+      IconData icon
+    ) = switch (widget.requirement) {
       NeedsFeature(:final feature) => (
           '${feature.label} is turned off',
           'Nothing was deleted: records made with it are kept and still '
@@ -240,8 +311,8 @@ final hubShellOverrides = <Override>[
     return const WorkspaceVisibilityFilter()
         .apply(workspaces, ref.watch(permissionContextProvider));
   }),
-  phoneDestinationsProvider
-      .overrideWith((ref) => hubPhoneDestinations(ref.watch(hubSurfaceProvider))),
+  phoneDestinationsProvider.overrideWith(
+      (ref) => hubPhoneDestinations(ref.watch(hubSurfaceProvider))),
   workspaceRouteGateProvider.overrideWithValue(hubRouteGate),
   docTypePresentationProvider.overrideWith((ref) {
     final plain = ref.watch(hubSurfaceProvider).plainLanguage;

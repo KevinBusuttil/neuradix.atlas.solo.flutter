@@ -1,13 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/einvoicing/hub_einvoice_actions.dart';
-import 'package:mercantis_hub_app/einvoicing/ubl_invoice.dart';
-import 'package:mercantis_hub_app/modules/common/countries.dart';
-import 'package:mercantis_hub_app/ledger/hub_interceptors.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart' hide isTrue;
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/setup_library/builtin_packs.dart';
-import 'package:mercantis_hub_app/setup_library/setup_pack_applier.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/einvoicing/hub_einvoice_actions.dart';
+import 'package:neuradix_atlas_app/einvoicing/ubl_invoice.dart';
+import 'package:neuradix_atlas_app/modules/common/countries.dart';
+import 'package:neuradix_atlas_app/ledger/hub_interceptors.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart' hide isTrue;
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/setup_library/builtin_packs.dart';
+import 'package:neuradix_atlas_app/setup_library/setup_pack_applier.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// S13: a submitted Sales Invoice renders as EN 16931-compliant UBL 2.1

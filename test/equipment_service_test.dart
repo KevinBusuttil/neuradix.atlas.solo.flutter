@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/field_service/equipment_service.dart';
-import 'package:mercantis_hub_app/field_service/job_service.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart' hide isTrue;
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/field_service/equipment_service.dart';
+import 'package:neuradix_atlas_app/field_service/job_service.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart' hide isTrue;
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// V4 repair/garage: customer equipment is a register whose value is the

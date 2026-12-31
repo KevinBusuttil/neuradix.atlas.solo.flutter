@@ -1,16 +1,18 @@
 # Neuradix Atlas — Commercialisation Implementation Plan
 
+> **31 December 2026 consolidation:** the [current architecture](evolution/BTL_Rust_ERP_Architecture_v0_1.md) and [implementation plan](evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md) govern the two complete Solo/Team Flutter repositories and supersede the former separate Core/Hub ownership. Solo targets owners without finance knowledge; independent use is an acceptance requirement. Existing commercial release gates below remain in force. See [implemented scope and validation](evolution/CONSOLIDATION_STATUS.md).
+
 **Status:** canonical implementation sequence for commercial readiness  
 **Date:** 2026-09-13  
 **Baseline reviewed:** `main` at `35f41dd847890ff1ec9aed3c63cb1dc54534dde6`  
 **Applies to:** `mercantis.hub.flutter` and, where explicitly stated, `mercantis.core.flutter` / Atlas Team backend  
 **Primary audience:** product owner, Claude Code, ChatGPT/Codex, maintainers and reviewers
 
-**Architecture-evolution companion, updated 31 December 2026:** [architecture revision 0.4](evolution/BTL_Rust_ERP_Architecture_v0_1.md) and the [P0–P7 evolution plan](evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md) govern the newly requested internal evolution of Atlas. For that work, begin with [Phase 0](evolution/CLAUDE_CODE_PHASE_0.md). These documents preserve Solo's standalone/offline product boundary and existing functionality. They do not replace the M1–M4 commercial release gates or imply that pending device/pilot acceptance is complete. Earlier roadmap implementation details are a baseline; the new architecture defines the evolution target.
+**Architecture-evolution companion, updated 31 December 2026:** [architecture revision 0.8](evolution/BTL_Rust_ERP_Architecture_v0_1.md) and the [P0–P7 evolution plan](evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md) govern the newly requested internal evolution of Atlas. For that work, begin with [Phase 0](evolution/CLAUDE_CODE_PHASE_0.md). These documents preserve Solo's standalone/offline product boundary and existing functionality. They do not replace the M1–M4 commercial release gates or imply that pending device/pilot acceptance is complete. Earlier roadmap implementation details are a baseline; the new architecture defines the evolution target.
 
 > This document is the execution roadmap for taking Atlas from its current state to a commercially ready **Atlas Solo**, then to a commercially ready **Atlas Team**.
 >
-> `docs/ROADMAP_V2_SOLO_TEAM.md` records the existing strategic Solo/Team baseline. Its older eight-phase sequencing is superseded by this document for commercial implementation priority and release gating. For the architecture-evolution programme, revision 0.4 defines the target architecture and the P0–P7 plan defines its implementation sequence; the M1–M4 release gates remain in force.
+> `docs/ROADMAP_V2_SOLO_TEAM.md` records the existing strategic Solo/Team baseline. Its older eight-phase sequencing is superseded by this document for commercial implementation priority and release gating. For the architecture-evolution programme, revision 0.8 defines the target architecture and the P0–P7 plan defines its implementation sequence; the M1–M4 release gates remain in force.
 
 ---
 

@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/reports/report_providers.dart';
+import 'package:neuradix_atlas_app/reports/report_providers.dart';
 
 /// After "Retry owed postings" writes ledger rows, the open reports must
 /// recompute instead of showing the cached figures without them.

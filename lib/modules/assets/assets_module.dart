@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// S10 Fixed Assets (Phase 5). The Asset is a REGISTER document — like a
 /// Job, it carries state (Draft → In Use → Disposed) but never posts GL

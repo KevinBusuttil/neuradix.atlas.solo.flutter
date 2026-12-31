@@ -2,11 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
-import 'package:mercantis_hub_app/navigation/hub_navigation.dart';
-import 'package:mercantis_hub_app/navigation/hub_shell.dart';
-import 'package:mercantis_hub_app/onboarding/business_preset.dart';
-import 'package:mercantis_hub_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/navigation/hub_navigation.dart';
+import 'package:neuradix_atlas_app/navigation/hub_shell.dart';
+import 'package:neuradix_atlas_app/onboarding/business_preset.dart';
+import 'package:neuradix_atlas_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/edition/atlas_edition.dart';
 
 import 'synthetic_business.dart';
 
@@ -61,9 +62,11 @@ List<Override> hubTestOverrides(
   HubSettings settings, {
   SyntheticBusiness? business,
   bool teamConnected = false,
+  AtlasEdition edition = AtlasEdition.solo,
 }) =>
     [
       ...(business ?? SyntheticBusiness()).overrides(),
+      atlasEditionProvider.overrideWithValue(edition),
       hubSettingsProvider.overrideWith(() => FixedHubSettings(settings)),
       approvalInboxSourceProvider
           .overrideWith((ref) => StaticApprovalInboxSource(const [])),
@@ -79,6 +82,7 @@ Future<ProviderContainer> pumpHub(
   double textScale = 1,
   ThemeData? theme,
   Key? boundaryKey,
+  AtlasEdition edition = AtlasEdition.solo,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -88,7 +92,7 @@ Future<ProviderContainer> pumpHub(
   await tester.pumpWidget(RepaintBoundary(
     key: boundaryKey,
     child: ProviderScope(
-      overrides: hubTestOverrides(settings),
+      overrides: hubTestOverrides(settings, edition: edition),
       child: HubAppHost(initialLocation: location, theme: theme),
     ),
   ));

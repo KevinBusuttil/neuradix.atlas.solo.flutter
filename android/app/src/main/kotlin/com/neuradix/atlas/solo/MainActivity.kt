@@ -1,4 +1,4 @@
-package com.neuradix.atlas
+package com.neuradix.atlas.solo
 
 import io.flutter.embedding.android.FlutterActivity
 

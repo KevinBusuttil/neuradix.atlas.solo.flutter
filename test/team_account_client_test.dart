@@ -4,9 +4,9 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/team/team_account_client.dart';
-import 'package:mercantis_hub_app/team/team_session.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/team/team_account_client.dart';
+import 'package:neuradix_atlas_app/team/team_session.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Team milestone 2 — the account plane: create/join a Team company,

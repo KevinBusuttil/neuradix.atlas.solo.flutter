@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Banking master data + reconciliation records (H1 — ported from the Swift Hub
 /// `Banking` module: BankAccount / BankStatementLine / BankReconciliation).

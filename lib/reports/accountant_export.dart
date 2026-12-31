@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// One financial statement chosen for the accountant export pack (HU1).
 typedef ExportStatement = ({String title, ReportResult result});

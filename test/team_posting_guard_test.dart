@@ -1,11 +1,11 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/hub_interceptors.dart';
-import 'package:mercantis_hub_app/payments/pos_checkout.dart';
-import 'package:mercantis_hub_app/team/team_posting_guard.dart';
-import 'package:mercantis_hub_app/team/team_posting_service.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/hub_interceptors.dart';
+import 'package:neuradix_atlas_app/payments/pos_checkout.dart';
+import 'package:neuradix_atlas_app/team/team_posting_guard.dart';
+import 'package:neuradix_atlas_app/team/team_posting_service.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 

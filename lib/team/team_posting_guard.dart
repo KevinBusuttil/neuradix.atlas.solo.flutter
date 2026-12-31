@@ -1,7 +1,9 @@
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 import '../ledger/hub_interceptors.dart';
+import '../edition/atlas_edition.dart';
+import '../edition/edition_posting_guard.dart';
 import '../ledger/ledger_derivation.dart';
 import '../ledger/ledger_values.dart';
 import 'team_books_lock.dart';
@@ -107,6 +109,11 @@ String _unsupported(String docType) =>
 /// engine).
 final teamAwareInterceptorsOverride =
     documentInterceptorsProvider.overrideWith((ref) => [
+          EditionPostingGuard(
+            requiresTeam: () =>
+                ref.read(atlasEditionProvider) == AtlasEdition.team,
+            hasSession: () => ref.read(teamSessionProvider) != null,
+          ),
           TeamPostingAuthorityGuard(
               () => ref.read(teamSessionProvider) != null),
           ...hubInterceptors,

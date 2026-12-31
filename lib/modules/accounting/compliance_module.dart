@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Compliance master data (H2 — ported from the Swift Hub
 /// `ComplianceDocTypes`): the periodic tax return and its boxes.

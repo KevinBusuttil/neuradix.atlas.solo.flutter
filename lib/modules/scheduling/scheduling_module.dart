@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// S1 scheduling core (Phase 1): bookable resources and the appointments
 /// that occupy them. Appointments are deliberately NOT submittable — they

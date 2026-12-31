@@ -4,8 +4,8 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:mercantis_hub_app/team/team_books_lock.dart';
-import 'package:mercantis_hub_app/team/team_session.dart';
+import 'package:neuradix_atlas_app/team/team_books_lock.dart';
+import 'package:neuradix_atlas_app/team/team_session.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 

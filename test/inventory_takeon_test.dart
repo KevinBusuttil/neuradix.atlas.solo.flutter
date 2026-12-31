@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart';
-import 'package:mercantis_hub_app/modules/stock/inventory_takeon.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart';
+import 'package:neuradix_atlas_app/modules/stock/inventory_takeon.dart';
 
 /// The one-time inventory take-on: measures the bins-vs-GL gap and drafts
 /// the balancing Opening Entry; agreement yields nothing to post.

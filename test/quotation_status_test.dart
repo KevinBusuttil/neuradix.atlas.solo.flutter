@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/modules/selling/hub_quotation_actions.dart';
-import 'package:mercantis_hub_app/modules/selling/quotation_status.dart';
-import 'package:mercantis_hub_app/onboarding/hub_seeder.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/modules/selling/hub_quotation_actions.dart';
+import 'package:neuradix_atlas_app/modules/selling/quotation_status.dart';
+import 'package:neuradix_atlas_app/onboarding/hub_seeder.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// The derived quotation lifecycle: Draft/Open/Sent/Accepted/Rejected/

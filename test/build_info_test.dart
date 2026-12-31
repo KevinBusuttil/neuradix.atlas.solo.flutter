@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/build_info.dart';
+import 'package:neuradix_atlas_app/build_info.dart';
 
 /// Under `flutter test` no `--dart-define`s are passed, so BuildInfo shows its
 /// fallbacks — and an un-stamped build must never masquerade as a real release.

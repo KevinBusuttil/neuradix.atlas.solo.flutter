@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../features/hub_feature.dart';
+import '../edition/atlas_edition.dart';
 import '../settings/hub_settings.dart';
 import '../team/team_session.dart';
 
@@ -10,10 +11,12 @@ import '../team/team_session.dart';
 /// pure functions of it, so the same engine and records sit underneath every
 /// shape of the product.
 class HubSurface {
-  const HubSurface(this.settings, {this.teamConnected = false});
+  const HubSurface(this.settings,
+      {this.teamConnected = false, this.edition = AtlasEdition.solo});
 
   final HubSettings settings;
   final bool teamConnected;
+  final AtlasEdition edition;
 
   bool has(HubFeature f) => settings.has(f);
 
@@ -43,4 +46,5 @@ class HubSurface {
 final hubSurfaceProvider = Provider<HubSurface>((ref) => HubSurface(
       ref.watch(hubSettingsProvider),
       teamConnected: ref.watch(teamSessionProvider) != null,
+      edition: ref.watch(atlasEditionProvider),
     ));

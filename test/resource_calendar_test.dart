@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/scheduling/resource_calendar.dart';
+import 'package:neuradix_atlas_app/scheduling/resource_calendar.dart';
 
 /// S1b: the calendar widget is pure presentation — lanes, positioned
 /// blocks, entry taps, and slot taps snapped down to the slot grid.

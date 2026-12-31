@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// One ledger account in the starter chart of accounts. [id] doubles as the
 /// deterministic record id the Company defaults point at.

@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
-import 'package:mercantis_hub_app/modules/selling/hub_conversion_actions.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/modules/selling/hub_conversion_actions.dart';
 
 /// H3 — which one-click conversion actions surface on which source document.
 /// Pure gating (no engine / UI); the conversions themselves are covered by

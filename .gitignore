@@ -43,3 +43,6 @@ windows/flutter/generated_plugins.cmake
 
 # Golden-test failure images (written by flutter test on a mismatch).
 **/failures/
+
+# Python validation helpers
+__pycache__/

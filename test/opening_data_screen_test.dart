@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/migration/take_on_templates.dart';
-import 'package:mercantis_hub_app/screens/opening_data_screen.dart';
-import 'package:mercantis_hub_app/team/team_session.dart';
+import 'package:neuradix_atlas_app/migration/take_on_templates.dart';
+import 'package:neuradix_atlas_app/screens/opening_data_screen.dart';
+import 'package:neuradix_atlas_app/team/team_session.dart';
 
 /// The opening-data wizard renders every take-on section with its template
 /// action, on a phone and on a desktop, before any file is chosen.

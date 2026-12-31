@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// The Hub's report catalogue — 14 flat "list-and-format" reports that read the
 /// real document store (mostly the ledger rows the derivation spine produces)

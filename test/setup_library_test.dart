@@ -1,14 +1,14 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart' hide isTrue;
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/onboarding/hub_seeder.dart';
-import 'package:mercantis_hub_app/setup_library/builtin_packs.dart';
-import 'package:mercantis_hub_app/setup_library/setup_pack.dart';
-import 'package:mercantis_hub_app/setup_library/setup_pack_applier.dart';
-import 'package:mercantis_hub_app/setup_library/setup_rule_engine.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart' hide isTrue;
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/onboarding/hub_seeder.dart';
+import 'package:neuradix_atlas_app/setup_library/builtin_packs.dart';
+import 'package:neuradix_atlas_app/setup_library/setup_pack.dart';
+import 'package:neuradix_atlas_app/setup_library/setup_pack_applier.dart';
+import 'package:neuradix_atlas_app/setup_library/setup_rule_engine.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// Setup Library foundation: tamper-evident pack bundles, idempotent apply

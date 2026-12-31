@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/property/lease_service.dart';
-import 'package:mercantis_hub_app/screens/rent_roll_screen.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/property/lease_service.dart';
+import 'package:neuradix_atlas_app/screens/rent_roll_screen.dart';
 
 /// V5: the rent roll shows active tenancies with arrears (worst first)
 /// and Draft leases waiting for activation.

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/dashboards/owner_kpis.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/dashboards/owner_kpis.dart';
 
 /// Pure tests for the owner dashboard KPIs (cash, overdue, bills due, month
 /// sales, VAT estimate) over a fake list function with a frozen clock.

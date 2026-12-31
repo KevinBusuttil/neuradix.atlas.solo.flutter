@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/deliveries/driver_today_logic.dart';
-import 'package:mercantis_hub_app/deliveries/pod_capture.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/deliveries/driver_today_logic.dart';
+import 'package:neuradix_atlas_app/deliveries/pod_capture.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// S12 driver UX: which route the driver sees (per-driver, today-first),

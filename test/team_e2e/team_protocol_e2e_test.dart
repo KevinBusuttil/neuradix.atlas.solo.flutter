@@ -6,8 +6,8 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:mercantis_hub_app/team/team_account_client.dart';
-import 'package:mercantis_hub_app/team/team_protocol.dart';
+import 'package:neuradix_atlas_app/team/team_account_client.dart';
+import 'package:neuradix_atlas_app/team/team_protocol.dart';
 
 /// C6 on a real backend: this app and the pinned server agree on the
 /// protocol contract, and the server answers every app request with its own

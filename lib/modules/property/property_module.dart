@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// V5 Property / Landlords (Phase 5). Composition again: the Property is
 /// a register (optionally tied to an S10 Asset — the building that

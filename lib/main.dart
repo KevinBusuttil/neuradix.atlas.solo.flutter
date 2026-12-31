@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 import 'auth/auth_store.dart';
 import 'backup/app_restart.dart';
-import 'hub_app.dart';
+import 'atlas_app.dart';
 import 'navigation/hub_navigation.dart';
 import 'navigation/hub_shell.dart';
 import 'printing/hub_print_formats.dart';
@@ -44,5 +44,5 @@ Widget buildAtlasApp() =>
         // business language.
         ...hubShellOverrides,
       ],
-      child: const MercantisHubApp(),
+      child: const AtlasApp(),
     ));

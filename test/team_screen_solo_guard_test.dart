@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
-import 'package:mercantis_hub_app/screens/solo_to_team_screen.dart';
-import 'package:mercantis_hub_app/screens/team_screen.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/screens/solo_to_team_screen.dart';
+import 'package:neuradix_atlas_app/screens/team_screen.dart';
 
 /// C3: a device whose books already hold issued documents is never offered
 /// the direct "create" or "join" connection (that splits the books, see

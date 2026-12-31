@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/hub_interceptors.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/hub_interceptors.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// Integration coverage for the Hub's [DocumentInterceptor]s: business-profile

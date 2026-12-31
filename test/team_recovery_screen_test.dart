@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
-import 'package:mercantis_hub_app/screens/team_recovery_screen.dart';
-import 'package:mercantis_hub_app/team/team_history.dart';
-import 'package:mercantis_hub_app/team/team_history_recovery.dart';
-import 'package:mercantis_hub_app/team/team_session.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/screens/team_recovery_screen.dart';
+import 'package:neuradix_atlas_app/team/team_history.dart';
+import 'package:neuradix_atlas_app/team/team_history_recovery.dart';
+import 'package:neuradix_atlas_app/team/team_session.dart';
 
 /// C4: what the user sees when the Team server was restored. The recovery
 /// itself runs against a real backend in

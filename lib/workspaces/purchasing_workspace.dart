@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 import '../features/hub_feature.dart';
 import '../navigation/hub_surface.dart';

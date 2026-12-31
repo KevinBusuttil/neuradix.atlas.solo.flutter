@@ -2,17 +2,17 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/backup/business_summary.dart';
-import 'package:mercantis_hub_app/backup/hub_backup.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart' show asNum;
-import 'package:mercantis_hub_app/migration/opening_reconciliation.dart';
-import 'package:mercantis_hub_app/migration/opening_take_on.dart';
-import 'package:mercantis_hub_app/migration/take_on_templates.dart';
-import 'package:mercantis_hub_app/modules/selling/hub_document_conversion.dart';
-import 'package:mercantis_hub_app/numbering/numbering_recovery.dart';
-import 'package:mercantis_hub_app/payments/guided_payment.dart';
-import 'package:mercantis_hub_app/reports/aggregating_reports.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/backup/business_summary.dart';
+import 'package:neuradix_atlas_app/backup/hub_backup.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart' show asNum;
+import 'package:neuradix_atlas_app/migration/opening_reconciliation.dart';
+import 'package:neuradix_atlas_app/migration/opening_take_on.dart';
+import 'package:neuradix_atlas_app/migration/take_on_templates.dart';
+import 'package:neuradix_atlas_app/modules/selling/hub_document_conversion.dart';
+import 'package:neuradix_atlas_app/numbering/numbering_recovery.dart';
+import 'package:neuradix_atlas_app/payments/guided_payment.dart';
+import 'package:neuradix_atlas_app/reports/aggregating_reports.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 

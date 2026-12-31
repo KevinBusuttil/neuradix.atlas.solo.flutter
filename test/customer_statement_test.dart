@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/modules/selling/customer_statement.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/modules/selling/customer_statement.dart';
 
 /// The customer statement: opening balance from pre-period rows, running
 /// balance through the period, closing balance = the customer's position.

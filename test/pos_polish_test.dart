@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/modules/pos/pos_parking.dart';
-import 'package:mercantis_hub_app/modules/pos/pos_receipt.dart';
-import 'package:mercantis_hub_app/modules/pos/pos_till_logic.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/modules/pos/pos_parking.dart';
+import 'package:neuradix_atlas_app/modules/pos/pos_receipt.dart';
+import 'package:neuradix_atlas_app/modules/pos/pos_till_logic.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// POS polish (Phase 6): barcode/code item resolution, parked (suspended)

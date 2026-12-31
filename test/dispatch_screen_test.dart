@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/screens/dispatch_screen.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/screens/dispatch_screen.dart';
 
 /// V1-3: the dispatch board renders its three zones — the request queue,
 /// jobs waiting for a slot, and the technicians' day lanes with job blocks.

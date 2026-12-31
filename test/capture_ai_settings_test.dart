@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/capture/capture_settings.dart';
-import 'package:mercantis_hub_app/capture/llm_receipt_extractor.dart';
+import 'package:neuradix_atlas_app/capture/capture_settings.dart';
+import 'package:neuradix_atlas_app/capture/llm_receipt_extractor.dart';
 
 /// ADR-049: AI settings model. Off by default; round-trips through JSON.
 void main() {

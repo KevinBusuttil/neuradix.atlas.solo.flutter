@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Document Capture (ADR-049). A lightweight intake record for a photographed
 /// or uploaded receipt/bill. The receipt image rides as a synced attachment

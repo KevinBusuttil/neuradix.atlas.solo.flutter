@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 /// Hosts the shared [NotificationInboxView] (ADR-048) as a hub route. Uses the
 /// `forCurrentUser` inbox so the logged-in operator sees the global feed plus

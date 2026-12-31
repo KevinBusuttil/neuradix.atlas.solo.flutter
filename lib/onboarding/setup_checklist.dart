@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 import '../ledger/ledger_values.dart';
 import '../settings/hub_settings.dart';
@@ -40,8 +40,10 @@ class SetupChecklist {
 
   final List<SetupChecklistItem> items;
 
-  List<SetupChecklistItem> get applicable =>
-      [for (final i in items) if (i.isApplicable) i];
+  List<SetupChecklistItem> get applicable => [
+        for (final i in items)
+          if (i.isApplicable) i
+      ];
 
   int get doneCount => applicable.where((i) => i.isDone).length;
   int get totalCount => applicable.length;
@@ -63,6 +65,7 @@ Future<SetupChecklist> buildSetupChecklist(
   DocumentEngine engine,
   HubSettings settings, {
   Set<String> roles = const {'System Manager'},
+  DateTime? asOf,
 }) async {
   Future<List<Document>> list(String docType) async {
     try {
@@ -86,7 +89,10 @@ Future<SetupChecklist> buildSetupChecklist(
     return v == null || isTrue(v); // blank counts as enabled (seeder default)
   });
 
-  final today = DateTime.now();
+  // Fiscal-year dates include the whole final calendar day, not only its
+  // midnight. Keep the clock injectable for deterministic boundary checks.
+  final now = asOf ?? DateTime.now();
+  final today = DateTime(now.year, now.month, now.day);
   final fiscalYears = await list('Fiscal Year');
   final hasCurrentFiscalYear = fiscalYears.any((y) {
     final start = DateTime.tryParse('${y.payload['year_start_date'] ?? ''}');

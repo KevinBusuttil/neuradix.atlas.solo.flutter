@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Phase 4: the appointments composition pack. Not a vertical — a thin
 /// layer that composes what already exists (S1 scheduling, S4 deposits,

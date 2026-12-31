@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 import 'auth/auth_gate.dart';
 import 'auth/auth_store.dart';
 import 'backup/backup_scheduler.dart';
@@ -19,9 +19,11 @@ import 'settings/hub_settings.dart';
 import 'support/diagnostic_log.dart';
 import 'sync/company_sync.dart';
 import 'team/team_session.dart';
+import 'edition/atlas_edition.dart';
+import 'screens/team_screen.dart';
 
-class MercantisHubApp extends ConsumerWidget {
-  const MercantisHubApp({super.key});
+class AtlasApp extends ConsumerWidget {
+  const AtlasApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -55,6 +57,9 @@ class _OnboardingGate extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final hasCompany = ref.watch(companyExistsProvider);
+    final edition = ref.watch(atlasEditionProvider);
+    final needsConnection =
+        edition == AtlasEdition.team && ref.watch(teamSessionProvider) == null;
     return hasCompany.when(
       loading: () => MaterialApp(
         theme: MercantisTheme.light(),
@@ -71,13 +76,23 @@ class _OnboardingGate extends ConsumerWidget {
         home: StartupErrorScreen(error: e, stack: s),
       ),
       data: (exists) => exists
-          ? const AuthGate(child: _HubRouterApp())
+          ? AuthGate(
+              child: needsConnection
+                  ? MaterialApp(
+                      title: edition.title,
+                      theme: MercantisTheme.light(),
+                      darkTheme: MercantisTheme.dark(),
+                      themeMode: ref.watch(themeModeProvider),
+                      debugShowCheckedModeBanner: false,
+                      home: const TeamScreen(),
+                    )
+                  : const _HubRouterApp())
           : MaterialApp(
               theme: MercantisTheme.light(),
               darkTheme: MercantisTheme.dark(),
               themeMode: ref.watch(themeModeProvider),
               debugShowCheckedModeBanner: false,
-              home: const OnboardingScreen(),
+              home: OnboardingScreen(edition: edition),
             ),
     );
   }
@@ -98,7 +113,7 @@ class _HubRouterApp extends ConsumerWidget {
     ref.read(backupSchedulerProvider);
     final router = ref.watch(_hubRouterProvider);
     return MaterialApp.router(
-      title: 'Neuradix Atlas',
+      title: ref.watch(atlasEditionProvider).title,
       theme: MercantisTheme.light(),
       darkTheme: MercantisTheme.dark(),
       themeMode: ref.watch(themeModeProvider),
@@ -114,7 +129,7 @@ final _hubRouterProvider = Provider((ref) {
   // light up the shell notifications bell (badged with the operator's unread
   // count) pointing at the home workspace's notifications route.
   return nav.buildRouter(
-    brandLabel: 'Neuradix Atlas',
+    brandLabel: ref.watch(atlasEditionProvider).title,
     brandMark: 'N',
     notificationsLocation: '/w/home/notifications',
   );
@@ -148,7 +163,8 @@ final _bootProvider = FutureProvider<void>((ref) async {
   // Brand printed documents: register the company letterhead so every PDF
   // carries the business identity (changes apply on next launch, like
   // module visibility).
-  final companies = await engine.list('Company', userRoles: const {'System Manager'});
+  final companies =
+      await engine.list('Company', userRoles: const {'System Manager'});
   if (companies.isNotEmpty) {
     ref
         .read(printServiceProvider)
@@ -179,7 +195,8 @@ class _HubSplashScreen extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Container(
-              width: 72, height: 72,
+              width: 72,
+              height: 72,
               decoration: BoxDecoration(
                 color: theme.colorScheme.primary,
                 borderRadius: BorderRadius.circular(16),
@@ -187,7 +204,7 @@ class _HubSplashScreen extends StatelessWidget {
               child: const Icon(Icons.hub, color: Colors.white, size: 40),
             ),
             const SizedBox(height: 16),
-            Text('Neuradix Atlas', style: theme.textTheme.titleLarge),
+            Text(compiledEdition.title, style: theme.textTheme.titleLarge),
             const SizedBox(height: 24),
             const CircularProgressIndicator(),
           ],

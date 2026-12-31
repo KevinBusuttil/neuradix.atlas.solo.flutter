@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/features/hub_feature.dart';
-import 'package:mercantis_hub_app/settings/hub_settings.dart';
+import 'package:neuradix_atlas_app/features/hub_feature.dart';
+import 'package:neuradix_atlas_app/settings/hub_settings.dart';
 
 /// HU6 — the Owner/Accountant persona is a façade over advancedMode.
 void main() {

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/manufacturing/manufacturing_service.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/manufacturing/manufacturing_service.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// The Work-Order → completion-Stock-Entry auto-post: when a Work Order reaches

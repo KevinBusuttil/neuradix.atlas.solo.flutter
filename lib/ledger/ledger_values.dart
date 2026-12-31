@@ -3,7 +3,7 @@
 /// so every numeric/string read goes through these.
 library;
 
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Coerces a payload value to a number; returns 0 for null/garbage so ledger
 /// math never throws on a missing field.

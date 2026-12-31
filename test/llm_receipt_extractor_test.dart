@@ -4,7 +4,7 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:mercantis_hub_app/capture/llm_receipt_extractor.dart';
+import 'package:neuradix_atlas_app/capture/llm_receipt_extractor.dart';
 
 /// ADR-049: the provider-agnostic AI fallback. Driven through MockClient so the
 /// request shape and response parsing are verified without any network.

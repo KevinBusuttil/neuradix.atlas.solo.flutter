@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/manifest/hub_dashboards.dart';
-import 'package:mercantis_hub_app/manifest/hub_reports.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/manifest/hub_dashboards.dart';
+import 'package:neuradix_atlas_app/manifest/hub_reports.dart';
 
 /// A lister that returns the same fixed documents for any docType — enough to
 /// exercise the dashboard widgets' wiring without a database.

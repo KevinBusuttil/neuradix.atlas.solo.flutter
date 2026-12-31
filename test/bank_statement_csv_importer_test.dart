@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/modules/banking/bank_statement_csv_importer.dart';
+import 'package:neuradix_atlas_app/modules/banking/bank_statement_csv_importer.dart';
 
 /// H1 — the bank statement CSV importer across the formats banks actually emit.
 void main() {

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/screens/conflicts_screen.dart';
-import 'package:mercantis_hub_app/sync/conflict_providers.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/screens/conflicts_screen.dart';
+import 'package:neuradix_atlas_app/sync/conflict_providers.dart';
 
 /// Phase 0.10: the conflicts screen shows both sides of each stuck document
 /// and offers keep-mine / take-theirs — no silent winner.

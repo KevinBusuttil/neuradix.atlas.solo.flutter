@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/modules/banking/bank_matcher.dart';
+import 'package:neuradix_atlas_app/modules/banking/bank_matcher.dart';
 
 /// H1 — the pure bank reconciliation matcher.
 void main() {

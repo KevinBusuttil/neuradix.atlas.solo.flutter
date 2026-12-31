@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/ledger/hub_tax_engine.dart';
+import 'package:neuradix_atlas_app/ledger/hub_tax_engine.dart';
 
 /// Pure unit tests for the VAT calculator. No database — exercises the exact
 /// grouping / rounding / zero-rate rules ported from the Swift `HubTaxEngine`.

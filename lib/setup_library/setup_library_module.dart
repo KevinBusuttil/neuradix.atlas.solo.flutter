@@ -1,4 +1,4 @@
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 /// Atlas Setup Library doctypes (ATLAS_SETUP_LIBRARY_AND_RULE_FIRST_AI.md):
 ///

@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:mercantis_core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
 
 import '../ledger/ledger_values.dart';
 import 'setup_pack.dart';

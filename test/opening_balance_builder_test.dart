@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_hub_app/modules/accounting/opening_balance_builder.dart';
+import 'package:neuradix_atlas_app/modules/accounting/opening_balance_builder.dart';
 
 /// H2 — the opening-balance Journal Entry builder.
 void main() {

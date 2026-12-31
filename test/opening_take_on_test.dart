@@ -1,11 +1,11 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart' show asNum;
-import 'package:mercantis_hub_app/migration/opening_reconciliation.dart';
-import 'package:mercantis_hub_app/migration/opening_take_on.dart';
-import 'package:mercantis_hub_app/migration/take_on_templates.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart' show asNum;
+import 'package:neuradix_atlas_app/migration/opening_reconciliation.dart';
+import 'package:neuradix_atlas_app/migration/opening_take_on.dart';
+import 'package:neuradix_atlas_app/migration/take_on_templates.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 import 'support/books_harness.dart';

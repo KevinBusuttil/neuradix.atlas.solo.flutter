@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/payments/guided_payment.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/payments/guided_payment.dart';
 
 /// Pure tests for the guided Receive Payment / Pay Supplier builder: open-invoice
 /// selection/ordering, FIFO auto-allocation, and Payment Entry construction.

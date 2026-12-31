@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/membership/membership_service.dart';
-import 'package:mercantis_hub_app/screens/members_screen.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/membership/membership_service.dart';
+import 'package:neuradix_atlas_app/screens/members_screen.dart';
 
 /// V7: the members list renders billing state per member and the right
 /// action per status.

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:mercantis_core_ui/mercantis_core_ui.dart';
+import 'package:neuradix_atlas_app/platform/core_ui/mercantis_core_ui.dart';
 
 /// Team-only: approvals route decisions between people, so the workspace is
 /// shown when this device is connected to Atlas Team (see hub_workspaces).

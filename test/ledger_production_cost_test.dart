@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mercantis_core/mercantis_core.dart';
-import 'package:mercantis_hub_app/ledger/hub_interceptors.dart';
-import 'package:mercantis_hub_app/ledger/ledger_derivation.dart';
-import 'package:mercantis_hub_app/ledger/ledger_derivation_service.dart';
-import 'package:mercantis_hub_app/ledger/ledger_values.dart';
-import 'package:mercantis_hub_app/manifest/hub_manifest.dart';
-import 'package:mercantis_hub_app/onboarding/hub_seeder.dart';
+import 'package:neuradix_atlas_app/platform/core/mercantis_core.dart';
+import 'package:neuradix_atlas_app/ledger/hub_interceptors.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_derivation.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_derivation_service.dart';
+import 'package:neuradix_atlas_app/ledger/ledger_values.dart';
+import 'package:neuradix_atlas_app/manifest/hub_manifest.dart';
+import 'package:neuradix_atlas_app/onboarding/hub_seeder.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 /// H5 valuation: a Manufacture Stock Entry posts the produced good into stock at
