@@ -1,7 +1,79 @@
 # Neuradix Atlas Solo
 
-The consolidated Core/Hub application and its Git history are being imported into this repository.
+A complete Flutter ERP application for business owners without finance training.
+Solo brings everyday invoicing, expenses, payments and accountant reports into a
+plain-language interface. Local business operations work without a Team server.
 
-Source repositories: [Core](https://github.com/KevinBusuttil/mercantis.core.flutter) and [Hub](https://github.com/KevinBusuttil/mercantis.hub.flutter).
+This repository integrates the former `mercantis.core.flutter` runtime/UI and
+`mercantis.hub.flutter` application in one package. The companion
+[Atlas Team application](https://github.com/KevinBusuttil/neuradix.atlas.team.flutter)
+has its own repository and business/finance interface.
 
-The completed import includes the revised architecture, implementation plan, edition interface and validation evidence.
+## Current implementation and plan
+
+Start with the [architecture and implementation guide](docs/evolution/README.md).
+The [architecture revision 0.8](docs/evolution/BTL_Rust_ERP_Architecture_v0_1.md)
+and [plan revision 1.6](docs/evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md)
+record the edition split and the continuing M0/P0–P7 programme.
+[Consolidation status](docs/evolution/CONSOLIDATION_STATUS.md) distinguishes actual
+merged code and validation from future work.
+
+Solo's acceptance rule is firm: a non-finance owner must be able to set up and
+operate the business, correct mistakes and prepare the accountant's reports
+using the app's guidance without needing a finance person. The current owner
+interface is the starting implementation; representative-user acceptance and
+complete period-qualified accountant handover remain planned work.
+
+## Run and validate
+
+Use Flutter 3.44.0, matching CI:
+
+```bash
+flutter pub get --enforce-lockfile
+flutter run
+flutter analyze
+flutter test --exclude-tags=team-e2e --concurrency=2 --timeout=2m
+python3 tool/check_shared_sources.py /path/to/neuradix.atlas.team.flutter
+```
+
+This repository defaults to Solo via `lib/edition/edition_defaults.dart`.
+Use the Team repository for Team builds. Both use the internal package name
+`neuradix_atlas_app` to keep common source compatible. There is no Core Git
+package dependency, local multi-repository workspace or framework build step.
+
+## Source layout
+
+| Path | Responsibility |
+| --- | --- |
+| `lib/main.dart`, `lib/atlas_app.dart` | Application startup and edition-aware routing |
+| `lib/edition` | Fixed build edition and posting-authority guard |
+| `lib/experience/solo`, `lib/experience/team` | Distinct home experiences |
+| `lib/platform/core` | Integrated metadata, document, storage and workflow engine |
+| `lib/platform/core_ui` | Integrated Flutter UI/runtime components |
+| `lib/modules`, `lib/ledger`, `lib/screens` | Preserved ERP features, calculations and workflows |
+| `test/platform`, `test/edition`, `test` | Imported Core tests, edition checks and existing ERP regression tests |
+
+New native identity: `com.neuradix.atlas.solo`; display name: Neuradix Atlas Solo.
+Android, iOS/iPadOS, macOS and Windows runners are retained. Historical build
+results do not prove these new identities on hardware. See the [transition and
+validation notes](docs/evolution/CONSOLIDATION_STATUS.md) before moving existing
+books, and the [release gates](docs/release/SOLO_RELEASE_READINESS.md).
+
+Preserved modules include selling, buying, stock, accounting, CRM, banking,
+reporting and the optional specialist workflows already in Hub. Their existing
+identifiers and financial behaviour remain stable. The Rust evolution and
+stock-closing enhancements are separate later work packages.
+
+## Maintenance
+
+Apply shared financial/runtime/protocol fixes to both edition repositories,
+link the companion commits and run the shared-source comparison. Separate
+repositories intentionally require paired maintenance; do not reintroduce a
+separate Flutter framework simply to avoid making the second change.
+
+Normal CI runs one Linux validation job. Native release builds, backend
+acceptance and marketing renders are explicit workflows; use them when their
+scope requires it. See [CI policy](docs/CI_POLICY.md). The existing
+[commercialisation plan](docs/COMMERCIALISATION_IMPLEMENTATION_PLAN.md) and
+[user guides](docs/solo/README.md) remain reference material; refresh legacy
+branding, screenshots and acceptance evidence as each new edition is qualified.
