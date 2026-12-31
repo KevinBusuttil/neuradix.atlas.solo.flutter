@@ -1,5 +1,10 @@
 # Neuradix Atlas Solo
 
+**Current delivery priority: Team first.** See the
+[Team delivery plan](docs/team/TEAM_FIRST_DELIVERY_PLAN.md) for the active Team
+RC/GA sequence and next increment. Dedicated Solo development and release work
+are deferred; its product guarantees and necessary shared maintenance remain.
+
 A complete Flutter ERP application for business owners without finance training.
 Solo brings everyday invoicing, expenses, payments and accountant reports into a
 plain-language interface. Local business operations work without a Team server.
@@ -12,8 +17,8 @@ has its own repository and business/finance interface.
 ## Current implementation and plan
 
 Start with the [architecture and implementation guide](docs/evolution/README.md).
-The [architecture revision 0.8](docs/evolution/BTL_Rust_ERP_Architecture_v0_1.md)
-and [plan revision 1.6](docs/evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md)
+The [architecture revision 0.9](docs/evolution/BTL_Rust_ERP_Architecture_v0_1.md)
+and [plan revision 1.7](docs/evolution/Neuradix_Atlas_Evolution_Implementation_Plan.md)
 record the edition split and the continuing M0/P0–P7 programme.
 [Consolidation status](docs/evolution/CONSOLIDATION_STATUS.md) distinguishes actual
 merged code and validation from future work.
