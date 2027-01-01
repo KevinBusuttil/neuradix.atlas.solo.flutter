@@ -3,6 +3,8 @@
 **M3/M4 task status:** [47-task register and actual test evidence](docs/evolution/phase-0/TEAM_ACCEPTANCE_BASELINE.md) · [M3 Team RC tasks](https://github.com/KevinBusuttil/neuradix.atlas.team.flutter/issues/1) · [M4 Team 1.0 tasks](https://github.com/KevinBusuttil/neuradix.atlas.team.flutter/issues/2).
 M3: 3 completed, 28 partial, 5 outstanding tasks. M4: 0 completed, 7 partial, 4 outstanding. Neither milestone is complete. These counts are not an effort-weighted percentage. Team is canonical; Solo delivery remains deferred. CI stays manual-only.
 
+**Shared Studio specification.** [Atlas Studio](docs/specification/ATLAS_STUDIO.md) is mandatory for Team M3. The mirrored design references leave standalone Solo delivery deferred and preserve offline use.
+
 **Shared stock contract.** [Stock and warehouse completeness](docs/specification/CORE_STOCK_AND_WAREHOUSE.md#gates) is mandatory for Team M3 alongside finance and extensions. The [Team register](docs/evolution/phase-0/TEAM_ACCEPTANCE_BASELINE.md#stock-evidence) remains canonical. Preserve standalone offline operation and defer dedicated Solo release work.
 
 **Shared Team planning.** The [Rust and Flutter framework](docs/specification/EXTENSION_FRAMEWORK.md) is mandatory for Team M3. Solo preserves standalone offline operation. Dedicated Solo delivery remains deferred.
