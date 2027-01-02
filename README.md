@@ -1,5 +1,7 @@
 # Neuradix Atlas Solo
 
+**Shared specification 1.15 · Team first.** Dedicated Solo delivery remains deferred. [Manufacturing and planning completeness](docs/specification/CORE_MANUFACTURING_AND_PLANNING.md#gates) is mandatory. [Commands](docs/specification/production/PRODUCTION_COMMANDS.md) · [Acceptance](docs/specification/production/README.md) · [Task mapping](docs/specification/production/PRODUCTION_WORKSTREAMS.csv). Qualify native Flutter against the pinned Rust host. Require MP01–57 before the RC and MP58–60 in M4. Retain five workstreams and minimal manual CI.
+
 **Shared specification 1.14 · Team first.** Dedicated Solo delivery stays deferred. [Independent engineering](docs/specification/INDEPENDENT_ENGINEERING.md) · [Inventory Profiles](docs/specification/INVENTORY_PROFILES.md) · [Historical import](docs/specification/HISTORICAL_IMPORT.md). [M3/M4 decisions](docs/evolution/phase-0/TEAM_ACCEPTANCE_BASELINE.md#independent-evidence) retain the five streams, 17 May 2027 conditional target and minimal manual CI. Verification remains pending.
 
 **Shared Team M3 sales and purchasing specification.** Solo delivery remains deferred. [Specification 1.13](docs/specification/CORE_SALES_AND_PURCHASING.md#gates) · [Native Flutter workflows](docs/specification/USER_FUNCTIONAL_SPECIFICATION.md#trading-workflows) · [60 checks](docs/specification/trading/README.md) · [Team decisions](docs/evolution/phase-0/TEAM_ACCEPTANCE_BASELINE.md#trading-evidence). Application evidence remains pending across the existing five workstreams. Keep manual CI.
